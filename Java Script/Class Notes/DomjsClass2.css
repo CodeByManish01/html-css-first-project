@@ -1,0 +1,16 @@
+#box{
+    height: 200px;
+    width: 200px;
+    background-color: crimson;
+    border: 2px solid white;
+}
+body{
+    display: flex;
+    background-color: black;
+
+}
+button{
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+}

@@ -1,0 +1,33 @@
+@font-face {
+    font-family: horrer;
+    src: url(./HelpMe.ttf);
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#h1{
+    color: white;
+}
+.hh1{
+    background-color: crimson;
+}
+
+#h2{
+    font-family: horrer;
+} 
+
+
+#box{
+    background-color: crimson;
+    color: white;
+    text-align: center;
+}
